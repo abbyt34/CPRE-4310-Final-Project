@@ -4,7 +4,11 @@ from datetime import datetime
 INTERFACE = "eth1"
 
 # Stores the MAC address first observed for each IP address
-arp_table = {}
+arp_table = {
+    "10.10.1.1": "02:6a:45:9f:4b:ca",
+    "10.10.1.2": "02:ed:33:92:e3:b3",
+    "10.10.1.3": "02:0c:5e:c3:d0:7a"
+}
 
 def process_packet(packet):
     if ARP in packet:
